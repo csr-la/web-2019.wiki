@@ -21,7 +21,8 @@ JSON-File für Titel/Bilder der Unterkapitel aller Länder, unter anderem für K
 ## components
 
 **components/ContentBaseLayout.vue**  
-Grundgerüst für alle Seiten ausser "Home" und "Tagebuch"
+Grundgerüst für alle Seiten ausser "Home" und "Tagebuch"  
+Setup der Paragraph-/Tabellen-Nummerierung für alle Seiten
 
 **components/HeaderIcons.vue**  
 Info-Icons in Titelbild auf Länderseiten und Tagebuch
@@ -80,3 +81,18 @@ Aufklappbarer Container mit Angabe des Landes und der Zeitspanne
 
 **components/journal/JournalCardItem.vue**  
 Tagebucheintrag als "Registerkarte" mit Datum und Ort
+
+***
+
+## lang
+
+**lang/_language_.js**  
+Übersetzungsfiles für die Verwendung in pages/components
+
+***
+
+## layouts
+
+**layouts/default.vue**  
+Grundlayout für Elemente, welche auf allen Seiten identisch sind  
+Custom-CSS für alle Seiten
