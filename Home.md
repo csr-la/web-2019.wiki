@@ -8,3 +8,7 @@ Im Wiki wird der Aufbau des Projekts näher beschrieben. Mit dem nötigen Vorwis
 * [Tailwind CSS](https://tailwindcss.com/)
 
   Utility-First CSS Framework
+
+* [Netlify](https://www.netlify.com/)
+
+  Continuous Deployment über CDN
