@@ -2,4 +2,4 @@
 
 * [Home](Home)
 * [Dependencies](Dependencies)
-* [Files Folders](Files-Folders)
+* [Files & Folders](Files-&-Folders)
