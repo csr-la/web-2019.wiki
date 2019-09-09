@@ -1,1 +1,1 @@
-Welcome to the web-2019 wiki!
+Im Wiki wird der Aufbau des Projekts näher beschrieben. Mit dem nötigen Vorwissen sind damit Änderungen des Inhalts (und der Funktionalitäten) möglich.
