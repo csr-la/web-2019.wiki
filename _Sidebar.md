@@ -1,3 +1,3 @@
 # Inhalt
 
-[Home](Home)
+* [Home](Home)
