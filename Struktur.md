@@ -2,6 +2,17 @@ Die folgende Auflistung zeigt alle relevanten Verzeichnisse/Dateien.
 
 ***
 
+**nuxt.config.js**  
+Konfigurationsfile für Nuxt.js (Metadaten, Webfontloader, Plugins, purgeCSS, Module, i18n etc.)
+
+**package.json**  
+Meta-Daten, Scripts und Dependencies
+
+**tailwind.config.js**  
+Anpassung/Erweiterung der Standard-Tailwind Styles (Farben, Spacings, Schriften)
+
+***
+
 ## assets
 
 **assets/css/tailwind.css**  
@@ -96,3 +107,44 @@ Tagebucheintrag als "Registerkarte" mit Datum und Ort
 **layouts/default.vue**  
 Grundlayout für Elemente, welche auf allen Seiten identisch sind  
 Custom-CSS für alle Seiten
+
+***
+
+## pages
+
+**pages/_page_.vue**  
+Import und Setup von Content-Components und Navigationsbuttons, Name ergibt Seiten-URL
+
+***
+
+## plugins
+
+**plugins/fastClick.vue**  
+Import und Setup des FastClick-Plugins
+
+**plugins/global.vue**  
+Import der auf allen Seiten verfügbaren Komponenten
+
+**plugins/vue-lazyload.vue**
+Import und Setup des Vue-Lazyload-Plugins
+
+***
+
+## static
+
+**static/audio**  
+MP3-Files zur Verwendung im Tagebuch
+
+**static/images**  
+Bilder geordnet nach Seite, auf der sie verwendet werden
+
+**static/logos**  
+Logos HTW/KAS für Verwendung im Footer
+
+**static/_redirects**  
+Redirects basierend auf Browser-Sprache  
+Redirects von /de URLs auf Standard URL  
+Redirect von Netlify-Domain auf Standard-Domain (SEO)
+
+**static/favicon.ico**  
+Custom Favicon (Karte Lateinamerika)
