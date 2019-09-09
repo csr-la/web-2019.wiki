@@ -1,4 +1,4 @@
-Die folgende Auflistung listet alle relevanten Verzeichnisse/Dateien auf.
+Die folgende Auflistung zeigt alle relevanten Verzeichnisse/Dateien.
 
 ***
 
