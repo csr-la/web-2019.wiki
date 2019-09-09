@@ -49,3 +49,12 @@ Interaktive Karte mit Infos zu Ländern, Länderdaten und Kalkulationen der Balk
 
 **components/home/ImageHomeHeader.vue**  
 Fullpage Hintergrundbild mit Text auf Startseite
+
+### components/icons
+
+**components/icons/Icon_IconName_.vue**  
+Rohe SVG-Elemente optimiert für eine 24x24 View Box
+
+### components/journal
+
+**
