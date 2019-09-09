@@ -15,3 +15,12 @@ JSON-Files für BIP-Tabellen auf Länderseiten
 
 **assets/data/contents.json**  
 JSON-File für Titel/Bilder der Unterkapitel aller Länder, unter anderem für Kapitel-Filter auf Startseite
+
+***
+
+## components
+
+### components/common
+
+**assets/css/tailwind.css**  
+Import der Tailwind Styles, Custom-Styles für Vue.js/Nuxt.js Transitions
