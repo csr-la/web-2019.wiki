@@ -52,7 +52,7 @@ Fullpage Hintergrundbild mit Text auf Startseite
 
 ### components/icons
 
-**components/icons/Icon_IconName_.vue**  
+**components/icons/_IconName_.vue**  
 Rohe SVG-Elemente optimiert für eine 24x24 View Box
 
 ### components/journal
