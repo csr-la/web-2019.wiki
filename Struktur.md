@@ -20,6 +20,24 @@ JSON-File für Titel/Bilder der Unterkapitel aller Länder, unter anderem für K
 
 ## components
 
+**components/ContentBaseLayout.vue**  
+Grundgerüst für alle Seiten ausser "Home" und "Tagebuch"
+
+**components/HeaderIcons.vue**  
+Info-Icons in Titelbild auf Länderseiten und Tagebuch
+
+**components/ImageHeader.vue**  
+Titelbild für alle Seiten ausser "Home"
+
+**components/ImageSlider.vue**  
+Bildergalerie für Länderseiten und Tagebuch (Argentinien)
+
+**components/SideTable.vue**  
+Tabellen für Länderseiten
+
+**components/VideoCard.vue**  
+Video-Interviews auf Länderseiten
+
 ### components/common
 
 **components/common/FloatingMenu.vue**  
@@ -57,4 +75,8 @@ Rohe SVG-Elemente optimiert für eine 24x24 View Box
 
 ### components/journal
 
-**
+**components/journal/JournalCard.vue**  
+Aufklappbarer Container mit Angabe des Landes und der Zeitspanne
+
+**components/journal/JournalCardItem.vue**  
+Tagebucheintrag als "Registerkarte" mit Datum und Ort
