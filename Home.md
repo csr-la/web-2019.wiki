@@ -7,7 +7,7 @@ Im Wiki wird der Aufbau des Projekts näher beschrieben. Mit dem nötigen Vorwis
 * [Tailwind CSS](https://tailwindcss.com/)  
   Utility-First CSS Framework
 
-* [GitHub](https://github.com)
+* [GitHub](https://github.com)  
   Code-Hosting, Sharing, Kollaboration und Versionierung
 
 * [Netlify](https://www.netlify.com/)  
