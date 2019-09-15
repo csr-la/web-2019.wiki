@@ -12,8 +12,8 @@ Die wichtigsten Änderungen und wo sie vorgenommen werden können:
 
 | Änderung | File(s) | Vorgehen |
 | --- | --- | --- |
-| Titelbild | 00 | 00 |
-| Titel/Untertitel | 00 | 00 |
+| Titelbild | pages/index.vue | imgUrl in script/data |
+| Titel/Untertitel | lang/_sprache_.js | 00 |
 | Daten Infografik | 00 | 00 |
 
 ## Einleitung, Fazit, Empfehlungen, Quellen, Impressum
