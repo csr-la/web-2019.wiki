@@ -4,9 +4,9 @@ Die wichtigsten Änderungen und wo sie vorgenommen werden können:
 
 | Änderung | File(s) | Vorgehen |
 | --- | --- | --- |
-| Farben | 00 | 00 |
-| Fusszeile | 00 | 00 |
-| Navigationsbuttons | 00 | 00 |
+| Farben | tailwind.config.js | eigene Farben erweitern das Theme, theme/extend/colors |
+| Fusszeile | components/common/FooterContent.vue | Logos, Copyright und Links direkt im Code |
+| Navigationsbuttons | components/common/PageNavBtn.vue | erhält Link, Icon (prev oder next) und Farbe als Props |
 
 ## Startseite
 
