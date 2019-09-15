@@ -13,21 +13,21 @@ Die wichtigsten Änderungen und wo sie vorgenommen werden können:
 | Änderung | File(s) | Vorgehen |
 | --- | --- | --- |
 | Titelbild | pages/index.vue | imgUrl in script/data |
-| Titel/Untertitel | lang/_sprache_.js | 00 |
-| Daten Infografik | 00 | 00 |
+| Titel/Untertitel | lang/_sprache_.js | Keys siteTitle und siteSubTitle |
+| Daten Infografik | components/home/HomeInfo.vue | Zahlen in script/data |
 
 ## Einleitung, Fazit, Empfehlungen, Quellen, Impressum
 
 | Änderung | File(s) | Vorgehen |
 | --- | --- | --- |
-| Titelbild | 00 | 00 |
+| Titelbild | pages/_url_.vue | headerImg in script/data |
 
 ## Länderseiten
 
 | Änderung | File(s) | Vorgehen |
 | --- | --- | --- |
-| Titelbild | 00 | 00 |
-| Länder-Facts | 00 | 00 |
+| Titelbild | pages/_url_.vue | headerImg in script/data |
+| Länder-Facts | pages/_url_.vue | iconData in script/data, schmale Leerzeichen (&thinsp;) als Tausendertrennzeichen |
 | Tabellendaten | 00 | 00 |
 | Bilder in Slideshow | 00 | 00 |
 | Bilder zu Unterkapiteln | 00 | 00 |
