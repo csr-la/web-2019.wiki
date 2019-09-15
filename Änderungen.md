@@ -28,17 +28,17 @@ Die wichtigsten Änderungen und wo sie vorgenommen werden können:
 | --- | --- | --- |
 | Titelbild | pages/_url_.vue | headerImg in script/data |
 | Länder-Facts | pages/_url_.vue | iconData in script/data, schmale Leerzeichen (thinsp) als Tausendertrennzeichen |
-| Tabellendaten | 00 | 00 |
-| Bilder in Slideshow | 00 | 00 |
-| Bilder zu Unterkapiteln | 00 | 00 |
-| Interviews | 00 | 00 |
-| Fazit-Video | 00 | 00 |
-| Karte | 00 | 00 |
+| Tabellendaten | assets/data/exports-gdp/_country_.json | Quelle, Beschreibung (alle Sprachen) und Daten in File |
+| Bilder in Slideshow | pages/_url_.vue | sliderImages in script/data |
+| Bilder zu Unterkapiteln | assets/data/contents.json | imgPath (Länderseite), imgThumbnail (Startseite Kapitelübersicht) |
+| Interviews | pages/_url_.vue | VideoCard Komponenten, type: "interview", Name, imgSrc, und Video-ID von Switch Tube |
+| Fazit-Video | pages/_url_.vue | VideoCard Komponenten, type: "conclusion", Name, imgSrc, und Video-ID von Switch Tube |
+| Karte | pages/_url_.vue | iframe mit Klassen w-full und h-104, Link zu Google MyMaps Karte |
 
 ## Tagebuch
 
 | Änderung | File(s) | Vorgehen |
 | --- | --- | --- |
-| Tagebuch-Facts | 00 | 00 |
-| Länder-Karten | 00 | 00 |
-| Tagebuch-Registerkarte | 00 | 00 |
+| Tagebuch-Facts | components/HeaderIcons.vue | Zahlen hardcoded im zweiten Abschnitt |
+| Länder-Karten | components/journal/_sprache_/Journal.vue | JournalCard Komponente, Props: country, fromDay, fromMonth, toDay, toMonth |
+| Tagebuch-Registerkarte | components/journal/_sprache_/Journal.vue | JournalCardItem Komponente, Props: weekday, day, month, country |
