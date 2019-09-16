@@ -125,7 +125,7 @@ Import und Setup des FastClick-Plugins
 **plugins/global.vue**  
 Import der auf allen Seiten verfügbaren Komponenten
 
-**plugins/vue-lazyload.vue**
+**plugins/vue-lazyload.vue**  
 Import und Setup des Vue-Lazyload-Plugins
 
 ***
