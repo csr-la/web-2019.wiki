@@ -13,8 +13,8 @@ Im Wiki wird der Aufbau des Projekts näher beschrieben. Mit dem nötigen Vorwis
 * [Netlify](https://www.netlify.com/)  
   Continuous Deployment über CDN
 
-* [Domain-Anbieter](https://www.hostpoint.ch)
-  Domain (URL), Abrechnung per Rechnung 1x jährlich
+* [Hostpoint](https://www.hostpoint.ch)
+  Domain-Anbieter (URL), Abrechnung per Rechnung 1x jährlich
 
 ## Einrichtung
 * Repository von GitHub in lokales Verzeichnis klonen
