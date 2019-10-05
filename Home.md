@@ -13,7 +13,7 @@ Im Wiki wird der Aufbau des Projekts näher beschrieben. Mit dem nötigen Vorwis
 * [Netlify](https://www.netlify.com/)  
   Continuous Deployment über CDN
 
-* [Hostpoint](https://www.hostpoint.ch)
+* [Hostpoint](https://www.hostpoint.ch)  
   Domain-Anbieter (URL), Abrechnung per Rechnung 1x jährlich
 
 ## Einrichtung
